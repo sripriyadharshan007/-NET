@@ -1,0 +1,201 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="WebFormsApp.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server"></asp:ContentPlaceHolder> - Game Store</title>
+    <style>
+        :root {
+            --bg-dark: #121212;
+            --bg-panel: #1e1e24;
+            --accent: #00d2ff;
+            --accent-hover: #3a7bd5;
+            --text-main: #e0e0e0;
+            --text-muted: #9e9e9e;
+            --promo-bg: linear-gradient(90deg, #ff416c 0%, #ff4b2b 100%);
+        }
+        
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--bg-dark); 
+            color: var(--text-main);
+        }
+
+        /* Banner */
+        .promo-banner {
+            background: var(--promo-bg);
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* Top Navigation */
+        .navbar { 
+            background-color: var(--bg-panel); 
+            display: flex; 
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 40px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-brand {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+        }
+
+        .navbar a { 
+            display: block; 
+            color: var(--text-main); 
+            text-align: center; 
+            padding: 22px 20px; 
+            text-decoration: none; 
+            font-weight: 600; 
+            font-size: 15px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .navbar a:hover, .navbar a.active { 
+            color: var(--accent);
+            background-color: rgba(255,255,255,0.05);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+        }
+
+        .btn-login {
+            background-color: var(--accent);
+            color: #121212 !important;
+            padding: 10px 24px !important;
+            border-radius: 4px;
+            margin-left: 20px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+        }
+        
+        .btn-login:hover {
+            background-color: var(--accent-hover);
+            color: white !important;
+            box-shadow: 0 4px 20px rgba(58, 123, 213, 0.6);
+            transform: translateY(-2px);
+        }
+
+        .nav-sort {
+            background-color: #1a1a2e;
+            color: #00d4ff;
+            border: 1px solid #00d4ff;
+            padding: 10px 14px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            outline: none;
+            transition: all 0.3s ease;
+            appearance: none;
+            -webkit-appearance: none;
+            padding-right: 30px;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2300d4ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 15px;
+        }
+
+        .nav-sort:hover {
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.25);
+            background-color: #1f1f3a;
+        }
+        
+        .nav-sort option {
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+        }
+
+        /* Main Content Area */
+        .content-wrapper { 
+            padding: 40px 20px; 
+            min-height: calc(100vh - 250px); 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+
+        /* Footer */
+        .footer { 
+            background-color: var(--bg-panel); 
+            color: var(--text-muted); 
+            text-align: center; 
+            padding: 30px 20px; 
+            margin-top: 40px; 
+            border-top: 1px solid #333;
+            font-size: 14px;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+        <!-- Promotional Banner -->
+        <div class="promo-banner">
+            &#9733; SUMMER SALE IS LIVE: Up to 80% off on top titles! Use code SUMMER26 at checkout.
+        </div>
+        
+        <!-- Navigation Bar -->
+        <div class="navbar">
+            <a href="Default.aspx" class="nav-brand">GameStore</a>
+            
+            <div class="nav-links">
+                <a href="Default.aspx">Home</a>
+                <a href="Store.aspx">Store</a>
+                <a href="Library.aspx">Library</a>
+                <a href="Wishlist.aspx">Wishlist</a>
+                <a href="Cart.aspx">Cart</a>
+            </div>
+            
+            <div class="nav-actions">
+                <asp:DropDownList ID="ddlSortBy" runat="server" CssClass="nav-sort" AutoPostBack="true" OnSelectedIndexChanged="ddlSortBy_SelectedIndexChanged">
+                    <asp:ListItem Text="Sort By: Most Popular" Value="Popular"></asp:ListItem>
+                    <asp:ListItem Text="Sort By: Price (Low to High)" Value="PriceAsc"></asp:ListItem>
+                    <asp:ListItem Text="Sort By: Price (High to Low)" Value="PriceDesc"></asp:ListItem>
+                    <asp:ListItem Text="Sort By: Newest Arrivals" Value="Newest"></asp:ListItem>
+                    <asp:ListItem Text="Sort By: Top Rated" Value="TopRated"></asp:ListItem>
+                </asp:DropDownList>
+                <asp:HyperLink ID="lnkLogin" runat="server" NavigateUrl="~/Login.aspx" CssClass="btn-login">Login</asp:HyperLink>
+            </div>
+        </div>
+
+        <!-- Dynamic Content Area -->
+        <div class="content-wrapper">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; <%: DateTime.Now.Year %> GameStore Platform. All rights reserved.</p>
+            <p style="font-size: 12px; margin-top: 10px;">All games available for Windows, Mac, and Linux. Trademarks belong to their respective owners.</p>
+        </div>
+    </form>
+</body>
+</html>

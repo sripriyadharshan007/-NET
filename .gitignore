@@ -1,0 +1,23 @@
+# Build outputs
+WebFormsApp/bin/
+WebFormsApp/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docview
+
+# Temp / log files
+WebFormsApp/build_log.txt
+WebFormsApp/build_output.txt
+WebFormsApp/build_error.txt
+WebFormsApp/build_report.txt
+WebFormsApp/compile_log.txt
+WebFormsApp/db_check.txt
+WebFormsApp/files.txt
+
+# OS
+Thumbs.db
+.DS_Store

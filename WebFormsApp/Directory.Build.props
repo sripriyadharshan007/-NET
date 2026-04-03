@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <OutputPath>bin\</OutputPath>
+    <OutDir>bin\</OutDir>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,7 @@
+﻿USE GameStore;
+GO
+TRUNCATE TABLE Library;
+DELETE FROM Games;
+DBCC CHECKIDENT ('Games', RESEED, 0);
+GO
+

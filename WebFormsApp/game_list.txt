@@ -1,0 +1,74 @@
+Id,Title,ImageUrl
+--,-----,--------
+1,Grand Theft Auto VI,https://cdn.cloudflare.steamstatic.com/steam/apps/1732993/header.jpg
+2,Grand Theft Auto V,https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg
+3,Call of Duty Modern Warfare III,https://cdn.cloudflare.steamstatic.com/steam/apps/1624703/header.jpg
+4,Call of Duty Black Ops 6,https://cdn.cloudflare.steamstatic.com/steam/apps/1408308/header.jpg
+5,Assassin's Creed Mirage,https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg
+6,Assassin's Creed Valhalla,https://cdn.cloudflare.steamstatic.com/steam/apps/1185482/header.jpg
+7,Shadow of the Erdtree,https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg
+8,Elden Ring,https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg
+9,Cyberpunk 2077,https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg
+10,Red Dead Redemption 2,https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg
+11,God of War Ragnarok,https://cdn.cloudflare.steamstatic.com/steam/apps/2322010/header.jpg
+12,God of War,https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg
+13,The Last of Us Part II,https://cdn.cloudflare.steamstatic.com/steam/apps/1714500/header.jpg
+14,The Last of Us Part I,https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg
+15,Horizon Forbidden West,https://cdn.cloudflare.steamstatic.com/steam/apps/2561580/header.jpg
+16,Horizon Zero Dawn,https://cdn.cloudflare.steamstatic.com/steam/apps/1151640/header.jpg
+17,Ghost of Tsushima,https://cdn.cloudflare.steamstatic.com/steam/apps/2215771/header.jpg
+18,Spider-Man 2,https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg
+19,Marvel's Spider-Man,https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg
+20,Uncharted 4,https://cdn.cloudflare.steamstatic.com/steam/apps/2215771/header.jpg
+21,Uncharted Legacy of Thieves,https://cdn.cloudflare.steamstatic.com/steam/apps/2215771/header.jpg
+22,Death Stranding Director's Cut,https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1850570/header.jpg
+23,Returnal,https://cdn.cloudflare.steamstatic.com/steam/apps/347212/header.jpg
+24,Demon's Souls Remake,https://cdn.cloudflare.steamstatic.com/steam/apps/1731593/header.jpg
+25,Ratchet and Clank Rift Apart,https://cdn.cloudflare.steamstatic.com/steam/apps/1597962/header.jpg
+26,Final Fantasy XVI,https://cdn.cloudflare.steamstatic.com/steam/apps/359870/header.jpg
+27,Final Fantasy VII Rebirth,/images/games/final_fantasy_vii_rebirth.jpg
+28,Final Fantasy VII Remake,/images/games/final_fantasy_vii_remake.jpg
+29,Star Wars Jedi Survivor,https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/header.jpg
+30,Star Wars Jedi Fallen Order,https://cdn.cloudflare.steamstatic.com/steam/apps/1693980/header.jpg
+31,Batman Arkham Knight,https://cdn.cloudflare.steamstatic.com/steam/apps/208650/header.jpg
+32,Batman Arkham City,https://cdn.cloudflare.steamstatic.com/steam/apps/45510/header.jpg
+33,Halo Infinite,https://cdn.cloudflare.steamstatic.com/steam/apps/1240440/header.jpg
+34,Halo 5 Guardians,https://cdn.cloudflare.steamstatic.com/steam/apps/697250/header.jpg
+35,Gears 5,https://cdn.cloudflare.steamstatic.com/steam/apps/387461/header.jpg
+36,Gears of War 4,https://cdn.cloudflare.steamstatic.com/steam/apps/257419/header.jpg
+37,Forza Motorsport 8,https://cdn.cloudflare.steamstatic.com/steam/apps/1438800/header.jpg
+38,Forza Horizon 5,https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg
+39,Microsoft Flight Simulator,https://cdn.cloudflare.steamstatic.com/steam/apps/1618829/header.jpg
+40,Sea of Thieves,https://cdn.cloudflare.steamstatic.com/steam/apps/563212/header.jpg
+41,Fable,https://cdn.cloudflare.steamstatic.com/steam/apps/1390554/header.jpg
+42,Starfield,https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/header.jpg
+43,The Elder Scrolls VI,https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg
+44,Skyrim Anniversary Edition,https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg
+45,Fallout 5,https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/header.jpg
+46,Fallout 4,https://cdn.cloudflare.steamstatic.com/steam/apps/377160/header.jpg
+47,Mass Effect Legendary Edition,https://cdn.cloudflare.steamstatic.com/steam/apps/1328670/header.jpg
+48,Baldur's Gate 3,https://cdn.cloudflare.steamstatic.com/steam/apps/1086940/header.jpg
+49,Dragon Age The Veilguard,https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg
+50,Dragon Age Inquisition,https://cdn.cloudflare.steamstatic.com/steam/apps/1222690/header.jpg
+51,The Witcher 4,https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg
+52,The Witcher 3 Wild Hunt,https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg
+53,Hogwarts Legacy,https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg
+54,Diablo IV,https://cdn.cloudflare.steamstatic.com/steam/apps/2344520/header.jpg
+55,Overwatch 2,https://cdn.cloudflare.steamstatic.com/steam/apps/1085660/header.jpg
+56,World of Warcraft The War Within,https://cdn.cloudflare.steamstatic.com/steam/apps/2344520/header.jpg
+57,Destiny 2 The Final Shape,/images/games/destiny_2_the_final_shape.jpg
+58,Apex Legends Season 20,https://cdn.cloudflare.steamstatic.com/steam/apps/1553774/header.jpg
+59,Fortnite Chapter 5,https://cdn.cloudflare.steamstatic.com/steam/apps/482561/header.jpg
+60,Valorant Episode 8,https://cdn.cloudflare.steamstatic.com/steam/apps/1565655/header.jpg
+61,Counter-Strike 2,https://cdn.cloudflare.steamstatic.com/steam/apps/1132711/header.jpg
+62,Rainbow Six Siege Year 9,/images/games/rainbow_six_siege_year_9.jpg
+63,Battlefield 2042,https://cdn.cloudflare.steamstatic.com/steam/apps/1517290/header.jpg
+64,Battlefield V,/images/games/battlefield_v.jpg
+65,Tom Clancy's Ghost Recon Breakpoint,/images/games/tom_clancys_ghost_recon_breakpoint.jpg
+66,Watch Dogs Legion,/images/games/watch_dogs_legion.jpg
+67,Immortals Fenyx Rising,/images/games/immortals_fenyx_rising.jpg
+68,Far Cry 6,https://cdn.cloudflare.steamstatic.com/steam/apps/2369390/header.jpg
+69,Far Cry 5,https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg
+70,Steep,/images/games/steep.jpg
+
+(70 rows affected)
